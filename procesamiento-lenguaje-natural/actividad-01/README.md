@@ -68,5 +68,6 @@ El notebook utiliza pandas, spaCy, NumPy, SciPy y tqdm. Se conserva ejecutado, c
 - [Modelo español de spaCy](https://spacy.io/models/es#es_core_news_md).
 - [Documentación de spaCy](https://spacy.io/api/doc).
 
+-------------
+
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carrodher/procesamiento-lenguaje-natural/actividad-01/caracteristicasOdio.ipynb)
-procesamiento-lenguaje-natural/actividad-01/caracteristicasOdio.ipynb
