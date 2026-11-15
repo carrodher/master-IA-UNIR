@@ -16,9 +16,3 @@ La primera actividad aborda el preprocesamiento y la mejora de imágenes con poc
 - Las dependencias y los datos necesarios se indican en cada actividad.
 - Los ejemplos de laboratorio son material de referencia; no constituyen por sí solos la resolución de las actividades. Para reproducirlos es necesario disponer de los datos indicados y ejecutar las celdas en orden.
 - Los datasets externos deben obtenerse desde las fuentes indicadas, respetando sus licencias y condiciones de uso.
-
-<!-- notebook-validation:start -->
-[![Validar notebooks](https://github.com/carrodher/vision-artificial/actions/workflows/validate.yml/badge.svg)](https://github.com/carrodher/vision-artificial/actions/workflows/validate.yml)
-
-La comprobación automática valida el formato de los notebooks, detecta errores guardados y revisa enlaces locales Markdown y cabeceras de imágenes versionadas. No comprueba la integridad completa de las imágenes, no ejecuta los notebooks ni evalúa sus resultados. El workflow no se activa cuando solo cambian imágenes.
-<!-- notebook-validation:end -->
