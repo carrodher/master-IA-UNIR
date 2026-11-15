@@ -63,8 +63,4 @@ Los tiempos de ejecución pueden variar según el equipo y las condiciones del e
 
 ---
 
-<!-- colab-notebooks:start -->
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carrodher/master-IA-UNIR/blob/main/tecnicas-de-aprendizaje-automatico/actividad-01/regresion-lineal-arboles-decision.ipynb)
-
-El dataset debe descargarse y cargarse en la sesión siguiendo las instrucciones anteriores.
-<!-- colab-notebooks:end -->
