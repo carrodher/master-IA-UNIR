@@ -73,8 +73,4 @@ El cuaderno utiliza `BaseViewer` para recoger estadísticas. `WebViewer` está p
 
 ---
 
-<!-- colab-notebooks:start -->
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carrodher/master-IA-UNIR/blob/main/razonamiento-y-planificacion-automatica/actividad-01/busqueda_rutas.ipynb)
-
-El dataset debe descargarse y cargarse en la sesión siguiendo las instrucciones anteriores.
-<!-- colab-notebooks:end -->
