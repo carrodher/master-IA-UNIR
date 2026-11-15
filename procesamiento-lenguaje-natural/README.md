@@ -16,9 +16,3 @@ La asignatura aborda el texto como dato, el etiquetado morfosintáctico, el aná
 - Las dependencias, los modelos y los datasets necesarios se indican en cada actividad.
 - Los notebooks ejecutados conservan sus salidas para facilitar la consulta de los resultados. Para reproducirlos es necesario disponer de los datos y ejecutar las celdas en orden.
 - Los datasets externos deben obtenerse desde las fuentes indicadas, respetando sus licencias y condiciones de uso.
-
-<!-- notebook-validation:start -->
-[![Validar notebooks](https://github.com/carrodher/procesamiento-lenguaje-natural/actions/workflows/validate.yml/badge.svg)](https://github.com/carrodher/procesamiento-lenguaje-natural/actions/workflows/validate.yml)
-
-La comprobación automática valida el formato de los notebooks, detecta errores guardados y revisa enlaces locales de los archivos Markdown. No ejecuta el análisis ni modifica las salidas.
-<!-- notebook-validation:end -->
