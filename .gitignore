@@ -1,0 +1,9 @@
+# notebook-local-files:start
+# Archivos locales y temporales
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+# notebook-local-files:end
+
+.DS_Store
