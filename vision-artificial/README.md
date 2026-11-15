@@ -4,12 +4,6 @@ Repositorio personal con el código de las actividades de la asignatura **Visió
 
 Aquí iré incorporando los notebooks, scripts y documentación de las actividades desarrolladas durante la asignatura, organizados en carpetas independientes.
 
-## Objetivo
-
-Aplicar los conceptos de visión artificial mediante ejercicios prácticos y documentar el proceso de trabajo: preparación de imágenes, implementación de técnicas, análisis de resultados y limitaciones de las soluciones.
-
-La primera actividad aborda el preprocesamiento y la mejora de imágenes con poca iluminación mediante transformaciones de intensidad, procesamiento de histogramas y operadores aritméticos. El contenido del repositorio irá creciendo conforme avance en las actividades.
-
 ## Uso
 
 - Los notebooks pueden abrirse en **Google Colab** o en un entorno **Jupyter** compatible.

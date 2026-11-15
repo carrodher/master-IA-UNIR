@@ -4,12 +4,6 @@ Repositorio personal con el código de las actividades de la asignatura **Proces
 
 Aquí iré incorporando los notebooks, scripts y documentación de las actividades desarrolladas durante la asignatura, organizados en carpetas independientes.
 
-## Objetivo
-
-Aplicar los conceptos de procesamiento del lenguaje natural mediante ejercicios prácticos y documentar el proceso de trabajo: preparación de datos, implementación, análisis de resultados y limitaciones de las soluciones.
-
-La asignatura aborda el texto como dato, el etiquetado morfosintáctico, el análisis sintáctico y semántico, el modelado estadístico y neuronal del lenguaje, los Transformers y las aplicaciones de PLN y agentes conversacionales. El contenido del repositorio irá creciendo conforme avance en las actividades.
-
 ## Uso
 
 - Los notebooks pueden abrirse en **Google Colab** o en un entorno **Jupyter** compatible.
