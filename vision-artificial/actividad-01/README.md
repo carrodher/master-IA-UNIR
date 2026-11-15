@@ -40,8 +40,4 @@ Al visualizar imágenes leídas con OpenCV mediante Matplotlib, hay que revisar 
 
 ---
 
-<!-- colab-notebooks:start -->
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carrodher/vision-artificial/blob/main/actividad-01/Laboratorio%20VA.ipynb)
-
-El cuaderno requiere que las imágenes seleccionadas estén disponibles en el entorno de ejecución.
-<!-- colab-notebooks:end -->
