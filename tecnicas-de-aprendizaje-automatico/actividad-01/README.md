@@ -35,7 +35,7 @@ El R² del árbol se muestra como **1,0000** al redondear a cuatro decimales; es
 
 ## Cómo ejecutarlo
 
-1. Abrir [`TAA_Actividad_1.ipynb`](TAA_Actividad_1.ipynb) en [Google Colab](https://colab.research.google.com/).
+1. Abrir [`regresion-lineal-arboles-decision.ipynb`](regresion-lineal-arboles-decision.ipynb) en [Google Colab](https://colab.research.google.com/github/carrodher/master-IA-UNIR/blob/main/tecnicas-de-aprendizaje-automatico/actividad-01/regresion-lineal-arboles-decision.ipynb).
 2. Descargar el dataset [Air Quality](https://archive.ics.uci.edu/dataset/360/air+quality) y extraer `AirQualityUCI.csv`.
 3. Subir el CSV al almacenamiento de la sesión de Colab y comprobar que se encuentra en `/content/AirQualityUCI.csv`.
 4. Ejecutar todas las celdas en orden para cargar los datos, entrenar los modelos y generar las gráficas y métricas.
@@ -60,3 +60,11 @@ Los tiempos de ejecución pueden variar según el equipo y las condiciones del e
 - [Documentación de Matplotlib](https://matplotlib.org/stable/).
 - [Regresión lineal en scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html).
 - [Árboles de decisión para regresión en scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html).
+
+---
+
+<!-- colab-notebooks:start -->
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carrodher/master-IA-UNIR/blob/main/tecnicas-de-aprendizaje-automatico/actividad-01/regresion-lineal-arboles-decision.ipynb)
+
+El dataset debe descargarse y cargarse en la sesión siguiendo las instrucciones anteriores.
+<!-- colab-notebooks:end -->
