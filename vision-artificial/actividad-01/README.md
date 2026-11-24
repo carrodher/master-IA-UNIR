@@ -7,7 +7,7 @@ Este repositorio reúne el material de partida y documentará el procedimiento y
 ## Qué se ha hecho
 
 - Se dispone de cuatro imágenes en [`imagenes_originales/`](imagenes_originales/): `1013.png`, `1245.png`, `1430.png` y `1455.png`.
-- Se ha incorporado el cuaderno de referencia [`Laboratorio VA.ipynb`](<Laboratorio VA.ipynb>), con ejemplos de lectura, visualización y procesamiento de imágenes.
+- Se ha incorporado el cuaderno de referencia [`actividad-01.ipynb`](<actividad-01.ipynb>), con ejemplos de lectura, visualización y procesamiento de imágenes.
 - El cuaderno inspecciona las cuatro imágenes y compara, para cada una, el original, ajuste lineal, gamma, ecualización global, CLAHE y dos cadenas de operaciones.
 
 ## Resultados principales
@@ -16,7 +16,7 @@ El cuaderno genera imágenes procesadas, comparaciones visuales, histogramas, in
 
 ## Cómo ejecutarlo
 
-1. Abrir [`Laboratorio VA.ipynb`](<Laboratorio VA.ipynb>) en Jupyter o en [Google Colab](https://colab.research.google.com/github/carrodher/vision-artificial/blob/main/actividad-01/Laboratorio%20VA.ipynb).
+1. Abrir [`actividad-01.ipynb`](<actividad-01.ipynb>) en Jupyter o en [Google Colab](https://colab.research.google.com/github/carrodher/vision-artificial/blob/main/actividad-01/Laboratorio%20VA.ipynb).
 2. En un entorno local, instalar Jupyter, NumPy, Matplotlib y OpenCV: `python -m pip install jupyter numpy matplotlib opencv-python`.
 3. En Colab, ejecutar la primera celda y seleccionar exactamente cuatro archivos PNG en el diálogo de subida. Sus nombres pueden variar; el cuaderno los ordena alfabéticamente y utiliza el primero en los ejemplos. En Jupyter local, ejecutar desde `actividad-01` o la raíz del repositorio, con exactamente cuatro PNG en `actividad-01/imagenes_originales/`. Las imágenes subidas a Colab son temporales.
 4. Ejecutar todas las celdas, revisar los parámetros iniciales y estudiar las alternativas de cada imagen. Se genera un ZIP con imágenes, figuras, indicadores y configuración; en Colab, descargarlo desde el panel Archivos antes de cerrar la sesión.
